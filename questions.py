@@ -1,38 +1,36 @@
 QUESTIONS = [
     {
         "id": 1,
-        "question": "Quelle est la capitale de l'Australie ?",
+        "question": "Quel est le premier français à avoir gagné le tour de france ?",
         "options": [
-            "Sydney",
-            "Melbourne",
-            "Canberra",
-            "Perth"
+            "Maurice Garin",
+            "Jacques Anquetil",
+            "Bernard Hinault",
+            "Guillaume"
         ],
-        "reponse": "Canberra",
-        "explication": "Canberra est la capitale de l'Australie."
+        "reponse": "Maurice Garin",
+        "explication": "Il ne fallait pas tomber dans le panneau, c'est bien Maurice Garin le premier français à avoir gagné le tour de France en 1903."
     },
     {
         "id": 2,
-        "question": "Quelle planète est surnommée la planète rouge ?",
+        "question": "La France a t-elle déjà gagné une coupe du monde au rugby",
         "options": [
-            "Mars",
-            "Jupiter",
-            "Vénus",
-            "Saturne"
+            "Oui",
+            "Non"
         ],
-        "reponse": "Mars",
-        "explication": "Mars doit sa couleur à l'oxyde de fer."
+        "reponse": "Non",
+        "explication": "Malheureusement, la France n'a pas encore gagné de coupe du monde (peut être en 2027 🤞)."
     },
     {
         "id": 3,
-        "question": "Quel est le plus grand océan ?",
+        "question": "Quel animal est à la fois vivant et mort dans une expérience de pensé Erwin Schrödinger",
         "options": [
-            "Atlantique",
-            "Indien",
-            "Pacifique",
-            "Arctique"
+            "Chat",
+            "Dauphin",
+            "Souris",
+            "Chien"
         ],
-        "reponse": "Pacifique",
-        "explication": "Le Pacifique est le plus vaste océan."
+        "reponse": "Chat",
+        "explication": "Il s'agit du chat de Schrödinger imaginée en 1935 pour mettre en évidence les limites de l'interpretation de certains phénomènes en physique quantique."
     }
 ]
