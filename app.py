@@ -13,8 +13,10 @@ from database import (
     enregistrer_participation,
     enregistrer_reponses,
     recuperer_classement,
-    recuperer_participants_existants
+    recuperer_participants_existants,
+    supprimer_reponses
 )
+
 
 
 # ==================================================
@@ -55,7 +57,8 @@ valeurs_initiales = {
     "deadline": None,
     "participation_id": None,
     "participation_enregistree": False,
-    "resultats_enregistres": False
+    "resultats_enregistres": False,
+    "reponses_supprimees": False
 }
 
 for cle, valeur in valeurs_initiales.items():
@@ -259,58 +262,67 @@ if st.session_state.phase == "accueil":
         "plus tu gagnes de points !"
     )
 
-    try:
-        participants_existants = (
-            recuperer_participants_existants()
-        )
+    # Saisie libre du prénom
+    prenom = st.text_input(
+        "Entre ton prénom",
+        placeholder="Exemple : Clément",
+        max_chars=30
+    )
 
-    except Exception as e:
-        st.error(f"Erreur Supabase : {e}")
-        st.stop()
+    if st.button(
+        "🚀 Commencer le quiz",
+        use_container_width=True
+    ):
 
-    participants_disponibles = [
-        p for p in PARTICIPANTS
-        if p not in participants_existants
-    ]
+        # Nettoyage du prénom
+        prenom = prenom.strip()
 
-    if not participants_disponibles:
+        if not prenom:
 
-        st.warning(
-            "🏆 Tous les participants ont déjà joué !"
-        )
+            st.warning(
+                "Merci de renseigner ton prénom."
+            )
 
-    else:
+        elif not QUESTIONS:
 
-        prenom = st.selectbox(
-            "Sélectionne ton prénom",
-            options=participants_disponibles,
-            index=None,
-            placeholder="Choisis ton prénom..."
-        )
+            st.error(
+                "Aucune question n'est configurée."
+            )
 
-        if st.button(
-            "🚀 Commencer le quiz",
-            use_container_width=True
-        ):
+        else:
 
-            if prenom is None:
-                st.warning("Sélectionne ton prénom.")
+            try:
 
-            elif not QUESTIONS:
-                st.error("Aucune question configurée.")
-
-            else:
-
-                participants_actualises = (
+                # Vérifier si le prénom existe déjà
+                participants_existants = (
                     recuperer_participants_existants()
                 )
 
-                if prenom in participants_actualises:
-                    st.error("Ce participant a déjà joué.")
-                    st.stop()
+                # Comparaison sans tenir compte
+                # des majuscules/minuscules
+                prenoms_existants = [
+                    p.strip().casefold()
+                    for p in participants_existants
+                ]
 
-                demarrer_quiz(prenom)
-                st.rerun()
+                if prenom.casefold() in prenoms_existants:
+
+                    st.error(
+                        "Ce prénom a déjà participé au quiz. "
+                        "Tu ne peux pas rejouer."
+                    )
+
+                else:
+
+                    demarrer_quiz(prenom)
+                    st.rerun()
+
+            except Exception as e:
+
+                st.error(
+                    "Impossible de vérifier les participants : "
+                    f"{e}"
+                )
 
 
 # ==================================================
@@ -572,7 +584,32 @@ if st.session_state.phase == "resultats":
                     f"n°{position} au classement !"
                 )
 
-            ##### indentation 
+    ##### indentation 
+
+        # ==========================================
+        # NETTOYAGE DES RÉPONSES
+        # ==========================================
+
+        if (
+            st.session_state.resultats_enregistres
+            and not st.session_state.reponses_supprimees
+        ):
+
+            try:
+
+                supprimer_reponses(
+                    st.session_state.participation_id
+                )
+
+                st.session_state.reponses_supprimees = True
+
+            except Exception as e:
+
+                st.warning(
+                    "Le classement est enregistré, "
+                    "mais le nettoyage des réponses "
+                    f"a échoué : {e}"
+                )
             
             # ------------------------------------------
             # PODIUM

@@ -2,6 +2,10 @@ import streamlit as st
 from supabase import create_client
 
 
+# ==========================================
+# CONNEXION SUPABASE
+# ==========================================
+
 @st.cache_resource
 def get_supabase():
 
@@ -10,6 +14,10 @@ def get_supabase():
         st.secrets["SUPABASE_SERVICE_KEY"]
     )
 
+
+# ==========================================
+# ENREGISTRER UNE PARTICIPATION
+# ==========================================
 
 def enregistrer_participation(participation):
 
@@ -25,6 +33,10 @@ def enregistrer_participation(participation):
     )
 
 
+# ==========================================
+# ENREGISTRER LES RÉPONSES
+# ==========================================
+
 def enregistrer_reponses(reponses):
 
     supabase = get_supabase()
@@ -38,6 +50,10 @@ def enregistrer_reponses(reponses):
         .execute()
     )
 
+
+# ==========================================
+# RÉCUPÉRER LE CLASSEMENT
+# ==========================================
 
 def recuperer_classement():
 
@@ -57,6 +73,11 @@ def recuperer_classement():
         .data
     )
 
+
+# ==========================================
+# RÉCUPÉRER LES PARTICIPANTS EXISTANTS
+# ==========================================
+
 def recuperer_participants_existants():
 
     supabase = get_supabase()
@@ -71,3 +92,19 @@ def recuperer_participants_existants():
         ligne["prenom"]
         for ligne in resultat.data
     ]
+
+
+# ==========================================
+# SUPPRIMER LES RÉPONSES D'UN PARTICIPANT
+# ==========================================
+
+def supprimer_reponses(participation_id):
+
+    supabase = get_supabase()
+
+    return (
+        supabase.table("reponses")
+        .delete()
+        .eq("participation_id", participation_id)
+        .execute()
+    )
