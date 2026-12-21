@@ -249,17 +249,19 @@ if st.session_state.phase == "accueil":
 
     st.markdown(
         '''
-        Bienvenue dans ce petit quiz de départ. Les règles sont simples, il faut répondre correctement et le plus vite possible pour engranger le plus de points. \\
+        Bienvenue dans ce petit quiz de départ. Les règles sont simple : il faut répondre correctement et le plus vite possible pour engranger le plus de points. \\
         Les questions portent sur des sujets qui peuvent m'occuper à mes heures perdues, comme :
         
-        - Le sport 🏉(beaucoup de questions de rubgy)
-        - La musique 🎹 (malgrès un tout petit niveau, il m'arrive parfois de faire un peu de piano)
+        - Le sport 🏉(beaucoup de questions rubgy)
+        - La musique 🎹 (malgrè un tout petit niveau, il m'arrive parfois de faire un peu de piano)
         - L'astronomie ⚛️ (ce n'est pas vraiment une passion, mais je trouve fascinant le côté contre-intuitif de certaines théories)
         - Les mangas ⛩️ (un véritable otaku)
         - Les voyages ✈️ (avec un petit focus sur le Pérou, que j'ai eu la chance de visiter cette année)
         
 
-        Pour des soucis d'application peu robuste 😅, **je vous demande de ne participer qu'une fois**, sauf en cas de bug du lien, ce qui est fort probable. À la fin du quiz, vous pourrez voir votre classement et le gagnant remportera une petite récompense à mon retour début, janvier. 
+        Pour des soucis d'application peu robuste 😅, **je vous demande de ne participer qu'une fois**, sauf en cas de bug du lien. Je vous demande également de bien aller jusqu'au bout du quiz une fois que vous l'aurez commencé (sinon, il faut recommencer depuis le début, car les résultats ne sont pas sauvegardés).
+        \\
+        À la fin du quiz, vous pourrez voir votre classement et le gagnant remportera une petite récompense à mon retour, début janvier. 
         
         Encore merci pour cette (presque) année passée à vos cotés. J'espère que ce quiz vous plaira. 
 
