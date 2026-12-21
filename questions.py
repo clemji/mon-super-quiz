@@ -6,10 +6,10 @@ QUESTIONS = [
             "Maurice Garin",
             "Jacques Anquetil",
             "Bernard Hinault",
-            "Guillaume"
+            "Aucun Français n'a gagné le Tour..."
         ],
         "reponse": "Maurice Garin",
-        "explication": "Il ne fallait pas tomber dans le panneau, c'est bien Maurice Garin le premier Français à avoir gagné le Tour de France en 1903."
+        "explication": "Des Français ont bien gagné le Tour de France, et c'est Maurice Garin le premier Français à l'avoir gagné en 1903."
     },
     {
         "id": 2,
@@ -68,22 +68,20 @@ QUESTIONS = [
             "Toulon"
         ],
         "reponse": "Union Bordeaux Bègles",
-        "explication": "Pour ne pas dire que je m'acharne un peu sur eux, c'est bien l'UBB qui est double champion en titre."
+        "explication": "C'est bien l'UBB qui est double champion en titre. Cependant, le Stade Toulousain est le club le plus titré en Europe avec 6 victoires (toujours bon de le rappeler)."
     },
-
     {
         "id": 7,
-        "question": "Promis, c'est la dernière sur le rugby. Quelle équipe a remporté le plus de Coupes d'Europe ?",
+        "question": "Promis, c'est la dernière sur le rugby. Qui était président du club de Brive en 1997 lorsqu'ils ont gagné la coupe d'Europe ?",
         "options": [
-            "Union Bordeaux Bègles (UBB)",
-            "Stade Toulousain",
-            "Leinster",
-            "Toulon"
+            "Pierre Dauzier",
+            "Max Guazzini",
+            "Serge Blanco",
+            "Patrick Sébastien"
         ],
-        "reponse": "Stade Toulousain",
-        "explication": "Il s'agit encore une fois du Stade Toulousain avec 6 titres (toujours bon de rappeler qui sont les patrons)."
+        "reponse": "Patrick Sébastien",
+        "explication": "En 1997, Patrick Sébastien (le même Patrick qui chante les sardines) était président du club de Brive lorsqu'ils ont battu le Leicester en finale de coupe d'Europe."
     },
-
     {
         "id": 8,
         "question": "On change totalement de sujet avec un peu de science. Quel animal est à la fois vivant et mort dans une expérience de pensée d'Erwin Schrödinger ?",
@@ -96,7 +94,6 @@ QUESTIONS = [
         "reponse": "Chat",
         "explication": "Il s'agit du chat de Schrödinger, imaginé en 1935 pour mettre en évidence les limites de l'interprétation de certains phénomènes en physique quantique."
     },
-
     {
         "id": 9,
         "question": "Qui est l'auteur de la célèbre phrase 'Dieu ne joue pas aux dés' ?",
@@ -107,7 +104,7 @@ QUESTIONS = [
             "Werner Heisenberg"
         ],
         "reponse": "Albert Einstein",
-        "explication": "C'était Albert Einstein lors d'un débat avec Neils Bohr sur la dimension probabiliste de la mécanique quantique. Niels Bohr aurait répondu 'Mais qui êtes-vous, pour dire à Dieu ce qu'il doit faire ?'."
+        "explication": "C'est Albert Einstein ! Il a notamment exprimé cette idée dans une lettre adressée à Max Born en 1926. Cette phrase illustre son désaccord avec l'idée que le hasard joue un rôle fondamental dans les lois de la physique quantique."
     },
    {
         "id": 10,
@@ -155,19 +152,19 @@ QUESTIONS = [
             "Ludwig van Beethoven"
         ],
         "reponse": "Ludwig van Beethoven",
-        "explication": "Il s'agit de Ludwig van Beethoven qui l'a composé à la fin de l'année 1822."
+        "explication": "Il s'agit de Ludwig van Beethoven ! L'Hymne à la joie est issu du dernier mouvement de sa célèbre Neuvième Symphonie, créée en 1824. Cette mélodie est devenue l'hymne européen en 1972."
     },
     {
         "id": 14,
         "question": "A quelle age Mozart a-t-il écrit ses premières oeuvres ?",
         "options": [
-            "6 ans",
+            "5 ans",
             "3 ans",
             "11 ans",
             "16 ans"
         ],
-        "reponse": "6 ans",
-        "explication": "A l'age où on apprend encore à lire, Mozart avait déjà écrit 5 menuets, une sonate et un allegro 😲."
+        "reponse": "5 ans",
+        "explication": "Mozart a commencé à composer dès l'âge de 5 ans, en 1761. Un véritable enfant prodige."
     },
     {
         "id": 15,
@@ -179,8 +176,67 @@ QUESTIONS = [
             "Claude Debussy"
         ],
         "reponse": "Claude Debussy",
-        "explication": "C'est Claude Debussy qui a écrit ce morceau en 1882."
-    }
-
+        "explication": "C'est Claude Debussy ! Clair de lune est le troisième mouvement de sa Suite bergamasque, commencée vers 1890 et publiée en 1905. C'est aujourd'hui l'une des œuvres les plus célèbres du répertoire pour piano."
+    },
+    {
+       "id": 16,
+       "question": "On change encore de sujet pour parler de mangas. Quel est le manga le plus vendu dans le monde (sur le nombre d'exemplaires) ?",
+       "options": [
+            "Dragon Ball",
+            "Naruto",
+            "Bleach",
+            "One Piece"
+        ],
+        "reponse": "One Piece",
+        "explication": "Il s'agit de One Piece avec plus de 600 millions d'exemplaires vendus."
+    },
+    {
+       "id": 17,
+       "question": "Quel est le nom du studio qui a notamment produit Princesse Mononoke, le voyage de Chihiro ou encore Porco Rosso ?",
+       "options": [
+            "Toei Animation",
+            "Madhouse",
+            "Studio Ghibli",
+            "MAPPA"
+        ],
+        "reponse": "Studio Ghibli",
+        "explication": "C'est bien le studio Ghibli fondé par Hayao Miyazaki et Isao Takahata en 1985."
+    },
+    {
+       "id": 18,
+       "question": "Qui a écrit le manga Fullmetal Alchemist ?",
+       "options": [
+            "Eiichiro Oda",
+            "Hiromu Arakawa",
+            "Rumiko Takahashi",
+            "Paru Itagaki"
+        ],
+        "reponse": "Hiromu Arakawa",
+        "explication": "Fullmetal Alchemist a été écrit par la célèbre mangaka Hiromu Arakawa. Le manga s'est vendu à plus de 90 millions d'exemplaires."
+    },
+   {
+       "id": 19,
+       "question": "Dernière ligne droite avec quelques questions sur le Pérou. Quel est le nom de la première civilisation connue du Pérou",
+       "options": [
+            "Caral",
+            "Incas",
+            "Moche",
+            "Nazca"
+        ],
+        "reponse": "Caral",
+        "explication": "C'est la civilisation des Carals qui a prospéré entre 3000 et 1800 av JC."
+    },
+   {
+       "id": 20,
+       "question": "A quelle altitude (environ) se situe le lac Titicaca, situé entre la Bolivie et le Pérou ?",
+       "options": [
+            "1 000 m",
+            "2 300 m",
+            "3 800 m",
+            "4 500 m"
+        ],
+        "reponse": "3 800 m",
+        "explication": "Le lac Titicaca, connu pour être le plus haut lac navigable du monde, se situe environ à 3 800 m d'altitude."
+    },
 
 ]

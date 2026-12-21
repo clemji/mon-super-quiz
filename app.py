@@ -31,16 +31,8 @@ st.set_page_config(
 
 DUREE_QUESTION = 30
 
-PARTICIPANTS = [
-    "Clément",
-    "Thomas",
-    "Julie",
-    "Maxime",
-    "Sarah",
-    "Lucas"
-]
 
-st.title("🎯 Mon super quizz")
+st.title("🎯 Quiz de départ 🫡")
 
 
 # ==================================================
@@ -250,16 +242,30 @@ def sauvegarder_resultats():
 
 if st.session_state.phase == "accueil":
 
-    st.write("Bienvenue dans le quiz !")
-
     st.info(
         "⏱️ Tu disposes de 30 secondes "
         "pour répondre à chaque question."
     )
 
-    st.write(
-        "Plus tu réponds rapidement et correctement, "
-        "plus tu gagnes de points !"
+    st.markdown(
+        '''
+        Bienvenue dans ce petit quiz de départ. Les règles sont simples, il faut répondre correctement et le plus vite possible pour engranger le plus de points. \\
+        Les questions portent sur des sujets qui peuvent m'occuper à mes heures perdues, comme :
+        
+        - Le sport 🏉(beaucoup de questions de rubgy)
+        - La musique 🎹 (malgrès un tout petit niveau, il m'arrive parfois de faire un peu de piano)
+        - L'astronomie ⚛️ (ce n'est pas vraiment une passion, mais je trouve fascinant le côté contre-intuitif de certaines théories)
+        - Les mangas ⛩️ (un véritable otaku)
+        - Les voyages ✈️ (avec un petit focus sur le Pérou, que j'ai eu la chance de visiter cette année)
+        
+
+        Pour des soucis d'application peu robuste 😅, **je vous demande de ne participer qu'une fois**, sauf en cas de bug du lien, ce qui est fort probable. À la fin du quiz, vous pourrez voir votre classement et le gagnant remportera une petite récompense à mon retour début, janvier. 
+        
+        Encore merci pour cette (presque) année passée à vos cotés. J'espère que ce quiz vous plaira. 
+
+        Bon courage !
+
+        '''
     )
 
     # Saisie libre du prénom
